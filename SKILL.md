@@ -2,15 +2,12 @@
 name: launchmystore
 description: >
   Build, run, and customize a LaunchMyStore e-commerce store from natural
-  language. Use when the user wants to scaffold an app, ship a storefront /
-  checkout / admin extension, build and deploy a WASM Function, configure
-  App Bridge actions (Toast, Modal, ResourcePicker, SessionToken,
-  TitleBar...), manage products / orders / customers / themes via the
-  LaunchMyStore MCP server, or write Aqua (Liquid-dialect) theme code.
-  Triggers include: "build a LaunchMyStore app", "lms cli", "add a discount
-  function", "set up app bridge", "manage my store with AI", "write a theme
-  block", "install an extension", "deploy a function", "use launchmystore",
-  "lms", or any mention of LaunchMyStore / launchmystore.io.
+  language. Use to scaffold an app, ship storefront, checkout or admin
+  extensions, deploy WASM Functions, configure App Bridge actions, manage
+  products, orders, customers and themes through the LaunchMyStore MCP
+  server, or write Aqua (Liquid-dialect) theme code. Triggers include "lms
+  cli", "build a LaunchMyStore app", "manage my store with AI", or any
+  mention of LaunchMyStore / launchmystore.io.
 metadata:
   version: 1.1.1
   author: LaunchMyStore
